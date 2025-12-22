@@ -1,6 +1,8 @@
 EvoBagging - Reimplementação e Extensões (TCC)
 ===============================================
 
+Implementação do algoritmo EvoBagging para predição da Doença de Alzheimer, focado em reduzir o viés (bias) de modelos tradicionais em dados de saúde complexos
+
 Autoria
 -------
 **Autor:** Luiz Aparecido Joana  
